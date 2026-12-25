@@ -1,10 +1,17 @@
+<div align="center">
+
 # Episode 1: What Is LangChain?
 
-[Back to all episodes](../README.md) | [Watch this video](https://www.youtube.com/watch?v=ZOuAXXTa7W4) | [Playlist](https://youtube.com/playlist?list=PLUxA3ZHtfqAI&si=BzHO6QG8cY2bcEEd)
+<a href="https://www.youtube.com/watch?v=ZOuAXXTa7W4"><img src="../assets/episode-01.jpg" width="480" alt="Watch episode 1"></a>
 
-> The files for this episode will be added here soon.
+[**▶ Watch the video**](https://www.youtube.com/watch?v=ZOuAXXTa7W4) &nbsp;•&nbsp; [All episodes](../README.md) &nbsp;•&nbsp; [Next: Episode 2](../episode-02-messages/)
 
-## In this video
+</div>
+
+> [!NOTE]
+> The code for this episode will be added here soon.
+
+## What you learn
 
 - What LangChain is and how its building blocks fit together
 - Who uses LangChain and why

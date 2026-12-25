@@ -1,10 +1,17 @@
+<div align="center">
+
 # Episode 2: LangChain Messages in Depth
 
-[Back to all episodes](../README.md) | [Watch this video](https://www.youtube.com/watch?v=pjzKp02YZRM) | [Playlist](https://youtube.com/playlist?list=PLUxA3ZHtfqAI&si=BzHO6QG8cY2bcEEd)
+<a href="https://www.youtube.com/watch?v=pjzKp02YZRM"><img src="../assets/episode-02.jpg" width="480" alt="Watch episode 2"></a>
 
-> The files for this episode will be added here soon.
+[**▶ Watch the video**](https://www.youtube.com/watch?v=pjzKp02YZRM) &nbsp;•&nbsp; [All episodes](../README.md) &nbsp;•&nbsp; [Next: Episode 3](../episode-03-models/)
 
-## In this video
+</div>
+
+> [!NOTE]
+> The code for this episode will be added here soon.
+
+## What you learn
 
 - Model, LLM and ChatGPT: what is the difference?
 - How LangChain, LangGraph, LangSmith and Deep Agents fit together

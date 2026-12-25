@@ -1,32 +1,29 @@
+<div align="center">
+
 # LangChain Tutorial for Beginners
 
-![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![LangChain](https://img.shields.io/badge/langchain-1.6.0-orange) ![Cost](https://img.shields.io/badge/models-free-brightgreen)
+**Learn LangChain step by step, with small Python files you can run yourself.**
 
-The code for the YouTube series by **Data and AI Club**. Small Python files, real models, no paid account needed.
+![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![LangChain](https://img.shields.io/badge/langchain-1.6.0-orange) ![Models](https://img.shields.io/badge/models-free-brightgreen)
 
-**[Watch the playlist on YouTube](https://youtube.com/playlist?list=PLUxA3ZHtfqAI&si=BzHO6QG8cY2bcEEd)**
+[**▶ Watch the playlist**](https://youtube.com/playlist?list=PLUxA3ZHtfqAI&si=BzHO6QG8cY2bcEEd) &nbsp;•&nbsp; [**🚀 Quick start**](#-quick-start) &nbsp;•&nbsp; [**💻 Newest code**](episode-03-models/) &nbsp;•&nbsp; [**❓ Help**](#-something-not-working)
 
-## Table of contents
+</div>
 
-- [Episodes](#episodes)
-- [Quick start](#quick-start)
-- [What you need](#what-you-need)
-- [Packages](#packages)
-- [Repository structure](#repository-structure)
-- [If something goes wrong](#if-something-goes-wrong)
-- [Good to know](#good-to-know)
+## 📺 Episodes
 
-## Episodes
+| Video | What you learn | Code |
+|:---:|---|:---:|
+| <a href="https://www.youtube.com/watch?v=ZOuAXXTa7W4"><img src="assets/episode-01.jpg" width="250" alt="Episode 1"></a><br>**Episode 1** | **[What Is LangChain?](https://www.youtube.com/watch?v=ZOuAXXTa7W4)**<br>Do you actually need it, or just the API? | [Topics](episode-01-introduction/)<br>⏳ code soon |
+| <a href="https://www.youtube.com/watch?v=pjzKp02YZRM"><img src="assets/episode-02.jpg" width="250" alt="Episode 2"></a><br>**Episode 2** | **[LangChain Messages in Depth](https://www.youtube.com/watch?v=pjzKp02YZRM)**<br>Why your AI forgets you, and how to give it a memory | [Topics](episode-02-messages/)<br>⏳ code soon |
+| <a href="episode-03-models/"><img src="assets/episode-03.jpg" width="250" alt="Episode 3"></a><br>**Episode 3** | **LangChain Models in Depth**<br>Which AI should answer? Connect, choose, tune, stream and switch models<br><i>Video coming soon</i> | **[✅ Open the code](episode-03-models/)**<br>[PDF](episode-03-models/ep03_all_the_code.pdf) |
 
-| Episode | Video | What you learn | Code |
-|---|---|---|---|
-| [Episode 1](episode-01-introduction/) | [What Is LangChain? Do You Actually Need It, or Just the API?](https://www.youtube.com/watch?v=ZOuAXXTa7W4) | What LangChain is, when to use it, the alternatives | Coming soon |
-| [Episode 2](episode-02-messages/) | [LangChain Messages in Depth: Why Your AI Forgets You](https://www.youtube.com/watch?v=pjzKp02YZRM) | Messages, chat memory, tokens, streaming | Coming soon |
-| [Episode 3](episode-03-models/) | LangChain Models in Depth: Which AI Should Answer? (video coming soon) | Connect, choose, tune, stream and switch models | **Ready, with PDF** |
+**Next episode:** structured output.
 
-Next up: structured output.
+## 🚀 Quick start
 
-## Quick start
+> [!TIP]
+> New to Git? Click the green **Code** button at the top, then **Download ZIP**, and continue with step 2.
 
 **1. Get the code**
 
@@ -35,23 +32,29 @@ git clone https://github.com/datanaiclubyt-code/langchain-tutorial-for-beginners
 cd langchain-tutorial-for-beginners
 ```
 
-No Git? Click **Code > Download ZIP** at the top of this page.
+**2. Make a virtual environment** (open your system)
 
-**2. Make a virtual environment**
-
-Windows (PowerShell):
+<details>
+<summary><b>Windows</b></summary>
+<br>
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-macOS and Linux:
+</details>
+
+<details>
+<summary><b>macOS and Linux</b></summary>
+<br>
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
+
+</details>
 
 **3. Install the packages**
 
@@ -60,27 +63,80 @@ cd episode-03-models
 pip install -r requirements.txt
 ```
 
-**4. Add your own key**
+**4. Add your free key**
 
-Make a free key on [openrouter.ai](https://openrouter.ai). Copy `.env.example` to a new file named `.env` and put your key in it:
+Make a key on [openrouter.ai](https://openrouter.ai). Copy `.env.example`, name the copy `.env`, and put your key in it:
 
 ```
 OPENROUTER_API_KEY=your-key-here
 ```
 
-**5. Run your first example**
+> [!CAUTION]
+> Never share your `.env` file and never show it on a screen. Git ignores it in this repository.
+
+**5. Run your first example** 🎉
 
 ```bash
 python chapter_1_three_brains/example_1_three_models.py
 ```
 
-## What you need
+Three AI models answer the same question. From here, open [Episode 3](episode-03-models/) and follow the video.
 
-- Python 3.11 or newer (the files were tested on 3.13)
-- A free OpenRouter account
-- Any editor. The videos use VS Code.
+## ❓ Something not working?
 
-## Packages
+Click the message you see:
+
+<details>
+<summary><b>OPENROUTER_API_KEY must be set</b></summary>
+<br>
+
+Check that the file is named `.env` (not `.env.txt`) and sits in the episode folder.
+
+</details>
+
+<details>
+<summary><b>ModuleNotFoundError</b></summary>
+<br>
+
+Activate the virtual environment (step 2) and install the packages again (step 3).
+
+</details>
+
+<details>
+<summary><b>Too many requests</b></summary>
+<br>
+
+Free models have a daily limit. Wait, or use another model.
+
+</details>
+
+<details>
+<summary><b>The model was not found</b></summary>
+<br>
+
+Free models can be switched off. Pick another name on [openrouter.ai/models](https://openrouter.ai/models) and put it in the file.
+
+</details>
+
+<details>
+<summary><b>PowerShell does not let me run Activate.ps1</b></summary>
+<br>
+
+Run this, then try again. It only counts for the window you have open:
+
+```powershell
+Set-ExecutionPolicy -Scope Process RemoteSigned
+```
+
+</details>
+
+Still stuck? [Open an issue](https://github.com/datanaiclubyt-code/langchain-tutorial-for-beginners/issues) or write a comment under the video.
+
+## 📦 More details
+
+<details>
+<summary><b>Packages and versions</b></summary>
+<br>
 
 | Package | Version | What it does here |
 |---|---|---|
@@ -89,40 +145,37 @@ python chapter_1_three_brains/example_1_three_models.py
 | [langchain-openrouter](https://pypi.org/project/langchain-openrouter/) | 0.3.0 | Connects LangChain to the models on OpenRouter |
 | [python-dotenv](https://pypi.org/project/python-dotenv/) | any | Reads your key from the `.env` file |
 
-Each episode has its own `requirements.txt` with the versions used in the video.
+You need Python 3.11 or newer.
 
-## Repository structure
+</details>
+
+<details>
+<summary><b>Folder structure</b></summary>
+<br>
 
 ```
 langchain-tutorial-for-beginners/
-├── README.md
-├── .gitignore
-├── episode-01-introduction/      files coming soon
-├── episode-02-messages/          files coming soon
+├── episode-01-introduction/      topics (code soon)
+├── episode-02-messages/          topics (code soon)
 └── episode-03-models/
-    ├── README.md                 setup and a list of every file
+    ├── README.md                 start here
     ├── ep03_all_the_code.pdf     all the code in one PDF
-    ├── requirements.txt
+    ├── requirements.txt          the packages
     ├── .env.example              copy it to .env
-    ├── the_question.py           the question from the start of the video
+    ├── the_question.py           the start of the video
     ├── max.py                    the full app
     └── chapter_1 ... chapter_9   the examples, in video order
 ```
 
-## If something goes wrong
+</details>
 
-| You see | Do this |
-|---|---|
-| `OPENROUTER_API_KEY must be set` | Check that the file is named `.env` (not `.env.txt`) and sits in the episode folder |
-| `ModuleNotFoundError` | Activate the virtual environment and install the packages again |
-| Too many requests | Free models have a daily limit. Wait, or use another model |
-| Model not found | Free models can be switched off. Put another name from [openrouter.ai/models](https://openrouter.ai/models) in the file |
-| PowerShell blocks `Activate.ps1` | Run `Set-ExecutionPolicy -Scope Process RemoteSigned`, then try again |
+> [!NOTE]
+> Models answer differently every time, so your output will not match the video word for word. The bank, the customers and all numbers are made up. Nothing here is financial advice.
 
-## Good to know
+<div align="center">
 
-- Never upload or share your `.env` file. This repository ignores it, so Git will not pick it up.
-- Models answer differently every time. Your output will not match the video word for word.
-- The bank, the customers and all numbers in the examples are made up. Nothing here is financial advice.
+**Was this useful?** Give the repository a ⭐ and [watch the series](https://youtube.com/playlist?list=PLUxA3ZHtfqAI&si=BzHO6QG8cY2bcEEd).
 
-Questions or a mistake in the code? Open an [issue](https://github.com/datanaiclubyt-code/langchain-tutorial-for-beginners/issues) or write a comment under the video.
+Made by **Data and AI Club**
+
+</div>
