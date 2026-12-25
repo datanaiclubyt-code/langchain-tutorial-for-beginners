@@ -2,11 +2,11 @@
 
 # Episode 3: LangChain Models in Depth
 
-<a href="../README.md"><img src="../assets/episode-03.jpg" width="480" alt="Episode 3"></a>
+<a href="https://www.youtube.com/watch?v=Idfi3jtZEX8"><img src="../assets/episode-03.jpg" width="480" alt="Episode 3"></a>
 
 **Three AIs, three different answers. Which one should you trust?**
 
-Video coming soon &nbsp;•&nbsp; [**📄 Code as PDF**](ep03_all_the_code.pdf) &nbsp;•&nbsp; [**🤖 The full app**](#-the-full-app) &nbsp;•&nbsp; [All episodes](../README.md)
+[**▶ Watch the video**](https://www.youtube.com/watch?v=Idfi3jtZEX8) &nbsp;•&nbsp; [**📄 Code as PDF**](ep03_all_the_code.pdf) &nbsp;•&nbsp; [**🤖 The full app**](#-the-full-app) &nbsp;•&nbsp; [All episodes](../README.md)
 
 </div>
 
@@ -40,7 +40,7 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 0:48 | [the_question.py](the_question.py) | One loan question, three models, three different numbers. |
+| [0:48](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=48s) | [the_question.py](the_question.py) | One loan question, three models, three different numbers. |
 
 </details>
 
@@ -50,8 +50,8 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 4:41 | [example_1_three_models.py](chapter_1_three_brains/example_1_three_models.py) | Three models in one dictionary, one loop asks them all. |
-| 5:54 | [example_2_missing_key.py](chapter_1_three_brains/example_2_missing_key.py) | What happens without a key. This file should fail. |
+| [4:41](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=281s) | [example_1_three_models.py](chapter_1_three_brains/example_1_three_models.py) | Three models in one dictionary, one loop asks them all. |
+| [5:54](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=354s) | [example_2_missing_key.py](chapter_1_three_brains/example_2_missing_key.py) | What happens without a key. This file should fail. |
 
 </details>
 
@@ -61,8 +61,8 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 7:22 | [example_1_print_profiles.py](chapter_2_read_the_label/example_1_print_profiles.py) | model.profile: how much can it read, images, structured output. No request is sent. |
-| 8:10 | [example_2_who_can_read_it.py](chapter_2_read_the_label/example_2_who_can_read_it.py) | Which model can read a file of 300,000 tokens? |
+| [7:22](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=442s) | [example_1_print_profiles.py](chapter_2_read_the_label/example_1_print_profiles.py) | model.profile: how much can it read, images, structured output. No request is sent. |
+| [8:10](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=490s) | [example_2_who_can_read_it.py](chapter_2_read_the_label/example_2_who_can_read_it.py) | Which model can read a file of 300,000 tokens? |
 
 </details>
 
@@ -72,11 +72,11 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 11:11 | [example_1_calm_and_wild.py](chapter_3_two_answers/example_1_calm_and_wild.py) | Temperature 0 and 1.5, three times each. |
-| 13:34 | [example_2_for_one_call.py](chapter_3_two_answers/example_2_for_one_call.py) | A setting inside invoke counts for that one call only. |
-| 13:56 | [example_3_top_p.py](chapter_3_two_answers/example_3_top_p.py) | top_p: a shorter word list. |
-| 14:32 | [example_4_top_k_warning.py](chapter_3_two_answers/example_4_top_k_warning.py) | top_k is not a standard setting here, so LangChain warns. |
-| 15:09 | [example_5_support_and_ideas.py](chapter_3_two_answers/example_5_support_and_ideas.py) | Same model, two characters: calm for support, wild for ideas. |
+| [11:11](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=671s) | [example_1_calm_and_wild.py](chapter_3_two_answers/example_1_calm_and_wild.py) | Temperature 0 and 1.5, three times each. |
+| [13:34](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=814s) | [example_2_for_one_call.py](chapter_3_two_answers/example_2_for_one_call.py) | A setting inside invoke counts for that one call only. |
+| [13:56](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=836s) | [example_3_top_p.py](chapter_3_two_answers/example_3_top_p.py) | top_p: a shorter word list. |
+| [14:32](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=872s) | [example_4_top_k_warning.py](chapter_3_two_answers/example_4_top_k_warning.py) | top_k is not a standard setting here, so LangChain warns. |
+| [15:09](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=909s) | [example_5_support_and_ideas.py](chapter_3_two_answers/example_5_support_and_ideas.py) | Same model, two characters: calm for support, wild for ideas. |
 
 </details>
 
@@ -86,10 +86,10 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 15:58 | [example_1_timeout.py](chapter_4_line_goes_quiet/example_1_timeout.py) | timeout in this package means milliseconds. First the mistake, then the fix. |
-| 16:33 | [example_2_try_again.py](chapter_4_line_goes_quiet/example_2_try_again.py) | max_retries. In this package version, 2 means: keep trying for about five minutes. |
-| 18:20 | [example_3_polite_error.py](chapter_4_line_goes_quiet/example_3_polite_error.py) | The real error goes to the log, the customer gets a kind sentence. |
-| 18:58 | [example_4_plan_b.py](chapter_4_line_goes_quiet/example_4_plan_b.py) | with_fallbacks: the backup answers. The main model really was switched off. |
+| [15:58](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=958s) | [example_1_timeout.py](chapter_4_line_goes_quiet/example_1_timeout.py) | timeout in this package means milliseconds. First the mistake, then the fix. |
+| [16:33](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=993s) | [example_2_try_again.py](chapter_4_line_goes_quiet/example_2_try_again.py) | max_retries. In this package version, 2 means: keep trying for about five minutes. |
+| [18:20](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1100s) | [example_3_polite_error.py](chapter_4_line_goes_quiet/example_3_polite_error.py) | The real error goes to the log, the customer gets a kind sentence. |
+| [18:58](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1138s) | [example_4_plan_b.py](chapter_4_line_goes_quiet/example_4_plan_b.py) | with_fallbacks: the backup answers. The main model really was switched off. |
 
 </details>
 
@@ -99,9 +99,9 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 19:56 | [example_1_say_hello.py](chapter_5_managers_question/example_1_say_hello.py) | usage_metadata: 33 tokens for one word. |
-| 21:05 | [example_2_tokens_to_money.py](chapter_5_managers_question/example_2_tokens_to_money.py) | Tokens to money, with example prices. Runs without a key. |
-| 21:35 | [example_3_count_all_models.py](chapter_5_managers_question/example_3_count_all_models.py) | One counter for several models. |
+| [19:56](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1196s) | [example_1_say_hello.py](chapter_5_managers_question/example_1_say_hello.py) | usage_metadata: 33 tokens for one word. |
+| [21:05](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1265s) | [example_2_tokens_to_money.py](chapter_5_managers_question/example_2_tokens_to_money.py) | Tokens to money, with example prices. Runs without a key. |
+| [21:35](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1295s) | [example_3_count_all_models.py](chapter_5_managers_question/example_3_count_all_models.py) | One counter for several models. |
 
 </details>
 
@@ -111,8 +111,8 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 23:11 | [example_1_invoke_or_stream.py](chapter_6_silent_screen/example_1_invoke_or_stream.py) | Same question, same clock: invoke against stream. |
-| 24:12 | [example_2_add_the_pieces.py](chapter_6_silent_screen/example_2_add_the_pieces.py) | chunk + chunk = the whole message, with its token count. |
+| [23:11](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1391s) | [example_1_invoke_or_stream.py](chapter_6_silent_screen/example_1_invoke_or_stream.py) | Same question, same clock: invoke against stream. |
+| [24:12](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1452s) | [example_2_add_the_pieces.py](chapter_6_silent_screen/example_2_add_the_pieces.py) | chunk + chunk = the whole message, with its token count. |
 
 </details>
 
@@ -122,11 +122,11 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 25:02 | [example_1_loop_or_batch.py](chapter_7_the_queue/example_1_loop_or_batch.py) | Five questions one by one, then all together. |
-| 26:26 | [example_2_two_counters.py](chapter_7_the_queue/example_2_two_counters.py) | max_concurrency: only two calls at the same time. |
-| 26:33 | [example_3_one_fails.py](chapter_7_the_queue/example_3_one_fails.py) | return_exceptions: one question fails, the others are safe. |
-| 26:57 | [example_4_first_ready_first_out.py](chapter_7_the_queue/example_4_first_ready_first_out.py) | batch_as_completed: whoever is ready goes first. |
-| 27:07 | [example_5_async.py](chapter_7_the_queue/example_5_async.py) | ainvoke: the program can do other things while it waits. |
+| [25:02](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1502s) | [example_1_loop_or_batch.py](chapter_7_the_queue/example_1_loop_or_batch.py) | Five questions one by one, then all together. |
+| [26:26](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1586s) | [example_2_two_counters.py](chapter_7_the_queue/example_2_two_counters.py) | max_concurrency: only two calls at the same time. |
+| [26:33](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1593s) | [example_3_one_fails.py](chapter_7_the_queue/example_3_one_fails.py) | return_exceptions: one question fails, the others are safe. |
+| [26:57](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1617s) | [example_4_first_ready_first_out.py](chapter_7_the_queue/example_4_first_ready_first_out.py) | batch_as_completed: whoever is ready goes first. |
+| [27:07](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1627s) | [example_5_async.py](chapter_7_the_queue/example_5_async.py) | ainvoke: the program can do other things while it waits. |
 
 </details>
 
@@ -136,10 +136,10 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 28:19 | [example_1_two_brains_one_object.py](chapter_8_brain_swap/example_1_two_brains_one_object.py) | configurable_fields: change the model for one call. |
-| 28:49 | [example_2_loud_trap.py](chapter_8_brain_swap/example_2_loud_trap.py) | Without "openrouter:" in front of the name. This file should fail. |
-| 29:11 | [example_3_quiet_trap.py](chapter_8_brain_swap/example_3_quiet_trap.py) | max_tokens is not in the list, so it is ignored without a warning. |
-| 29:51 | [example_4_swap_in_a_chat.py](chapter_8_brain_swap/example_4_swap_in_a_chat.py) | A small chat: /brain strong swaps the model, the messages stay. |
+| [28:19](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1699s) | [example_1_two_brains_one_object.py](chapter_8_brain_swap/example_1_two_brains_one_object.py) | configurable_fields: change the model for one call. |
+| [28:49](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1729s) | [example_2_loud_trap.py](chapter_8_brain_swap/example_2_loud_trap.py) | Without "openrouter:" in front of the name. This file should fail. |
+| [29:11](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1751s) | [example_3_quiet_trap.py](chapter_8_brain_swap/example_3_quiet_trap.py) | max_tokens is not in the list, so it is ignored without a warning. |
+| [29:51](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1791s) | [example_4_swap_in_a_chat.py](chapter_8_brain_swap/example_4_swap_in_a_chat.py) | A small chat: /brain strong swaps the model, the messages stay. |
 
 </details>
 
@@ -149,8 +149,8 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 31:55 | [example_1_monthly_payment.py](chapter_9_case_solved/example_1_monthly_payment.py) | The formula: no model, no token, the same answer every time. Runs without a key. |
-| 32:20 | [example_2_who_should_answer.py](chapter_9_case_solved/example_2_who_should_answer.py) | A sorter: easy, hard or maths. Then a plain if. |
+| [31:55](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1915s) | [example_1_monthly_payment.py](chapter_9_case_solved/example_1_monthly_payment.py) | The formula: no model, no token, the same answer every time. Runs without a key. |
+| [32:20](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=1940s) | [example_2_who_should_answer.py](chapter_9_case_solved/example_2_who_should_answer.py) | A sorter: easy, hard or maths. Then a plain if. |
 
 </details>
 
@@ -160,7 +160,7 @@ Click a part to see its files. The time shows where it starts in the video.
 
 | Video | File | What it shows |
 |:---:|---|---|
-| 33:57 | [max.py](max.py) | Everything from the day in one small chat. Type exit to stop, /brain fast or /brain strong to choose the model, /brain auto to let Max choose. |
+| [33:57](https://www.youtube.com/watch?v=Idfi3jtZEX8&t=2037s) | [max.py](max.py) | Everything from the day in one small chat. Type exit to stop, /brain fast or /brain strong to choose the model, /brain auto to let Max choose. |
 
 </details>
 

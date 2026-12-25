@@ -16,7 +16,7 @@
 |:---:|---|:---:|
 | <a href="https://www.youtube.com/watch?v=ZOuAXXTa7W4"><img src="assets/episode-01.jpg" width="250" alt="Episode 1"></a><br>**Episode 1** | **[What Is LangChain?](https://www.youtube.com/watch?v=ZOuAXXTa7W4)**<br>Do you actually need it, or just the API? | [Topics](episode-01-introduction/)<br>⏳ code soon |
 | <a href="https://www.youtube.com/watch?v=pjzKp02YZRM"><img src="assets/episode-02.jpg" width="250" alt="Episode 2"></a><br>**Episode 2** | **[LangChain Messages in Depth](https://www.youtube.com/watch?v=pjzKp02YZRM)**<br>Why your AI forgets you, and how to give it a memory | [Topics](episode-02-messages/)<br>⏳ code soon |
-| <a href="episode-03-models/"><img src="assets/episode-03.jpg" width="250" alt="Episode 3"></a><br>**Episode 3** | **LangChain Models in Depth**<br>Which AI should answer? Connect, choose, tune, stream and switch models<br><i>Video coming soon</i> | **[✅ Open the code](episode-03-models/)**<br>[PDF](episode-03-models/ep03_all_the_code.pdf) |
+| <a href="https://www.youtube.com/watch?v=Idfi3jtZEX8"><img src="assets/episode-03.jpg" width="250" alt="Episode 3"></a><br>**Episode 3** | **[LangChain Models in Depth](https://www.youtube.com/watch?v=Idfi3jtZEX8)**<br>Which AI should answer? Connect, choose, tune, stream and switch models | **[✅ Open the code](episode-03-models/)**<br>[PDF](episode-03-models/ep03_all_the_code.pdf) |
 
 **Next episode:** structured output.
 
