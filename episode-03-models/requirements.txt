@@ -1,0 +1,4 @@
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-openrouter==0.3.0
+python-dotenv
